@@ -1,0 +1,9 @@
+/* Ek kurallar (3 Aralık): uzun ilçe adları kartın kapatma düğmesini dışarı itmesin (yazı boyunu ey_2026-12-03_v3.js ayarlar);
+   dar telefonlarda (Wix içinde harita 335 px'ten dar) sayfa sabit 1060 px kutuya sığsın, kart haritadan taşmasın. */
+.kart-ust > div { min-width: 0; }
+@media (max-width: 335px) {
+  .gomulu #harita { height: 440px; }
+  .ey-kart .leaflet-popup-content { max-width: calc(100vw - 72px); }
+}
+@media (max-width: 318px) { .gomulu #harita { height: 410px; } }
+@media (max-width: 295px) { .gomulu #harita { height: 380px; } }

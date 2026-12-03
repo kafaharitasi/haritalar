@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Türkiye'nin Sınırlarını Sıfırdan Çizdik · İlçenizi bulun · Kafa Haritası</title>
+<meta name="description" content="Yeni haritada her ilçe, merkezinden en çabuk varılan il merkezine bağlandı. İlçenizi bulun: bugün hangi ilde, yeni haritada hangi ile bağlanıyor.">
+<link rel="preload" href="yazi/bricolage-800.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="leaflet/leaflet.css">
+<link rel="stylesheet" href="ey_2026-12-03.css">
+<script src="gom.js"></script>
+</head>
+<body>
+<main class="sayfa">
+  <header class="bas-alan">
+    <p class="etiket">Kafa Haritası · Bölüm 12 · 81 il · ilçeler</p>
+    <h1>Türkiye'nin Sınırlarını Sıfırdan Çizdik</h1>
+    <p class="giris">Yeni haritada her ilçe, merkezinden yürüyerek ve arabayla en çabuk varılan il merkezine bağlandı. İlçenizi bulun: bugün hangi ilde, yeni haritada hangi ile bağlanıyor?</p>
+  </header>
+
+  <div class="arac">
+    <div class="ara-kutu">
+      <label for="ara" class="gizli">İlçenizi bulun</label>
+      <svg class="ara-ikon" viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12.6 12.6 17.5 17.5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
+      <input id="ara" type="search" placeholder="İlçenizi bulun (ör. Evren)" autocomplete="off" enterkeyhint="search" spellcheck="false" role="combobox" aria-expanded="false" aria-controls="ara-sonuc" aria-autocomplete="list">
+      <ul class="ara-sonuc" id="ara-sonuc" role="listbox" hidden></ul>
+    </div>
+    <button type="button" class="geri" id="geri" hidden>
+      <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M10 3 5 8l5 5" fill="none" stroke="currentColor" stroke-width="2"/></svg>Türkiye
+    </button>
+    <a class="tam-sayfa" href="./" target="_blank" rel="noopener">Tam sayfada aç<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M6 3h7v7M13 3 4 12" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></a>
+  </div>
+
+  <div class="harita-kap">
+    <div id="harita" role="application" aria-label="Türkiye haritası: iller yeni haritanın renkleriyle, bugünkü il sınırları siyah. Bir ile, sonra ilçenize dokunun." aria-describedby="harita-ipucu"></div>
+    <div class="tr-kutu" id="tr-kutu" aria-hidden="true"></div>
+    <div class="lejant" aria-hidden="true">
+      <span><i class="l-renk"></i>Yeni haritanın illeri</span>
+      <span><i class="l-cizgi"></i>Bugünkü il sınırı</span>
+    </div>
+    <div class="yukleniyor" id="yukleniyor">Harita yükleniyor…</div>
+  </div>
+  <p class="gizli" id="harita-ipucu">Haritanın metin karşılığı: arama kutusuna ilçenizi yazın; ilçenin kartı açılır.</p>
+
+  <section class="il-bilgi" id="il-bilgi" aria-live="polite" hidden></section>
+
+  <p class="sabit" id="sabit"></p>
+  <p class="atif" id="atif"></p>
+</main>
+<script src="leaflet/leaflet.js"></script>
+<script src="leaflet/topojson-client.min.js"></script>
+<script src="veri_2026-12-03.js"></script>
+<script src="ey_2026-12-03.js"></script>
+</body>
+</html>

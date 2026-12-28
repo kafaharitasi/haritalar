@@ -12,8 +12,8 @@ Haritaya bağlantı verirken `deprem/?il=Malatya` ya da `deprem/?deprem=us6000jl
 
 ## Gizlilik
 
-- Sayfalar çerez kullanmaz, tarayıcıda veri saklamaz, analitik ya da reklam kodu içermez.
-- Yazı tipi dahil bütün dosyalar bu sunucudan gelir; üçüncü taraf sunuculara istek gitmez.
+- Sayfalar çerez kullanmaz, tarayıcıda veri saklamaz, reklam kodu içermez.
+- Ziyaret sayısı Cloudflare Web Analytics ile, çerezsiz ve yalnız toplu olarak ölçülür. Yazı tipi dahil öteki bütün dosyalar bu sunucudan gelir.
 - Video sayfası, ziyaretçi "Videoyu oynat"a basana kadar YouTube'a bağlanmaz. Basınca `youtube-nocookie.com` adresindeki oynatıcı yüklenir. Bundan sonra YouTube'un kendi gizlilik kuralları geçerlidir.
 
 ## Veri ve lisanslar
